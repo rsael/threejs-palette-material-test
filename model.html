@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Palette Material GLB Model Test</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="hud">
+      <div class="hud__title">GLB Palette Material Test</div>
+      <a class="hud__link" href="/">Open procedural test</a>
+      <div class="hud__row"><span>Model</span><span>Imphenzia-PixPal.glb</span></div>
+      <div class="hud__row"><span>Base</span><span>atlas color</span></div>
+      <div class="hud__row"><span>Emission</span><span>glow map</span></div>
+      <div class="hud__row"><span>Attributes</span><span>blue reflect / green matte</span></div>
+      <label class="hud__control hud__toggle">
+        <span>Base Color</span>
+        <input id="base-color-enabled" type="checkbox" checked />
+      </label>
+      <label class="hud__control">
+        <span>Skybox</span>
+        <select id="skybox-mode">
+          <option value="hdri" selected>HDRI</option>
+          <option value="off">Off</option>
+          <option value="dark">Dark</option>
+          <option value="light">Light</option>
+        </select>
+      </label>
+      <label class="hud__control">
+        <span>Emissive <strong id="emissive-value">3.5</strong></span>
+        <input id="emissive-intensity" type="range" min="0" max="8" step="0.1" value="3.5" />
+      </label>
+      <label class="hud__control">
+        <span>Bloom <strong id="bloom-value">0.45</strong></span>
+        <input id="bloom-strength" type="range" min="0" max="1.5" step="0.01" value="0.45" />
+      </label>
+      <label class="hud__control">
+        <span>AO <strong id="ao-value">0.25</strong></span>
+        <input id="ao-strength" type="range" min="0" max="1" step="0.01" value="0.25" />
+      </label>
+      <label class="hud__control">
+        <span>Hue <strong id="hue-value">0</strong></span>
+        <input id="base-hue" type="range" min="-180" max="180" step="1" value="0" />
+      </label>
+      <label class="hud__control">
+        <span>Temperature <strong id="temperature-value">0.00</strong></span>
+        <input id="base-temperature" type="range" min="-1" max="1" step="0.01" value="0" />
+      </label>
+      <label class="hud__control">
+        <span>Tint <strong id="tint-value">0.00</strong></span>
+        <input id="base-tint" type="range" min="-1" max="1" step="0.01" value="0" />
+      </label>
+    </div>
+    <script type="module" src="/src/model-scene.js"></script>
+  </body>
+</html>
